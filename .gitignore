@@ -31,3 +31,18 @@ Thumbs.db
 *.swp
 
 # Demo artifacts (Infinia objects stay server-side)
+
+# Local-only dev scripts, notes and reference docs (kept on disk, not in GitHub)
+/check_icons.sh
+/debug_infinia.sh
+/test_cache.sh
+/deploy.sh
+/start.sh
+/START\ KV\ Cache\ Demo.bat
+/write_config.sh
+/backend/ddn_write_vllm_script.py
+/backend/expand_legal_contract.py
+/frontend/public/dynamo-nixl-architecture.jpg
+/DDN-EXA-vLLM-E.pdf
+/PROJECT_CONTEXT_MEMORY.md
+/SC26_THEATER_PRESENTATION_GUIDE.md

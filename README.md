@@ -2,7 +2,7 @@
 
 > **Live AI inference demo** showing how DDN Infinia Object Store eliminates LLM recomputation cost via real KV tensor offloading using vLLM + LMCache.
 
-Built for GTC Berlin & field sales demos. Runs on a single RTX 5090 (WSL2 / Ubuntu 22.04).
+Built for conference theater and field sales demos. Runs on a single RTX 5090 (WSL2 / Ubuntu 22.04).
 
 ---
 
