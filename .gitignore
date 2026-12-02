@@ -46,3 +46,11 @@ Thumbs.db
 /DDN-EXA-vLLM-E.pdf
 /PROJECT_CONTEXT_MEMORY.md
 /SC26_THEATER_PRESENTATION_GUIDE.md
+
+# Local-only presentation deck + template assets (served locally, not part of the app repo)
+/frontend/public/presentation/
+/frontend/public/template_assets/
+
+# Keep docs out of the repo: only README.md is tracked
+*.md
+!README.md
